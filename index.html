@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohamed Nashaat, backend developer</title>
+<meta name="description" content="Backend developer working in C# and ASP.NET Core. APIs, integrations, ERP/CRM systems.">
+<link rel="stylesheet" href="style.css"></head>
+<body><div class="pf-root">
+<header class="pf-hero">
+<p class="pf-prompt">$ whoami</p><h1 class="pf-name">Mohamed Nashaat</h1>
+<p class="pf-role">Backend developer · C# / ASP.NET Core</p>
+<p class="pf-intro">About two years building APIs, integrations and ERP/CRM systems. I like fixing production issues, tuning SQL and making backends boring in the best way.</p>
+<div class="pf-cta"><a class="pf-btn pf-btn-main" href="mailto:mohamed70nashaat@gmail.com">Email me</a><a class="pf-btn" href="https://github.com/Mohamed22Nashaat">GitHub</a><a class="pf-btn" href="https://www.linkedin.com/in/mohamed-nashaat-444725234">LinkedIn</a></div>
+<ul class="pf-stats"><li><b>25%</b><span>faster pages on a 45-module ERP</span></li><li><b>500+</b><span>daily users on that system</span></li><li><b>40%</b><span>less dev time with low-code</span></li></ul>
+
+</header>
+<section class="pf-sec"><h2><span>01</span> Experience</h2><ol class="pf-time" id="exp"></ol></section>
+<section class="pf-sec"><h2><span>02</span> Projects</h2><div class="pf-filters" id="filters" role="group" aria-label="Filter projects"></div><p class="pf-count" id="count"></p><div class="pf-grid" id="grid"></div></section>
+<section class="pf-sec"><h2><span>03</span> Skills</h2><div id="skills"></div></section>
+<section class="pf-sec"><h2><span>04</span> Education &amp; training</h2><ul class="pf-plain">
+<li><b>B.Sc. Computer Science</b>, Capital University, Cairo (2020 – 2024)</li>
+<li><b>Full Stack Diploma (.NET &amp; Angular)</b>, Route Academy (2024 – 2025)</li>
+<li>Mendix Rapid Developer Certificate · ITI: Web Development Using .NET, ASP.NET Core · Udemy: Clean Code with C#</li>
+<li>Anthropic: Claude 101, AI Fluency, Claude Cowork · ITIDA Gigs freelance program</li></ul></section>
+<footer class="pf-sec pf-foot"><h2><span>05</span> Say hello</h2><p>Cairo, Egypt. Open to on-site, hybrid, remote and relocation. Arabic (native), English (professional).</p><a class="pf-btn pf-btn-main" href="mailto:mohamed70nashaat@gmail.com">mohamed70nashaat@gmail.com</a></footer>
+</div>
+<script>
+const experience = [
+  { role: 'Technical Support Engineer, Backend APIs & Integrations', org: 'Qanawat.AI (remote, Kuwait)', when: 'Mar 2026 – Oct 2026', points: ['Investigated and fixed backend and API issues in a CRM platform: REST services, webhooks, logs and API responses.', 'Built and maintained WhatsApp Business API integrations with message automation and delivery-failure handling.'] },
+  { role: 'Full Stack Engineer', org: 'Accreditation Pioneers International (Cairo)', when: 'Jun 2025 – Dec 2025', points: ['Worked on JCIT, a hospital ERP of 45 integrated modules, 500+ daily users, hospitals in Saudi Arabia and the UAE.', 'Stabilized the legacy Web Forms system, then refactored it to ASP.NET Core with Angular.', 'Optimized SQL queries and backend logic, cutting page load times by 25%.'] },
+  { role: 'Mendix Developer Intern', org: 'Code 81 (Cairo)', when: 'Dec 2024 – Apr 2025', points: ['Built low-code business applications in an Agile team, reducing development time by 40%.'] },
+  { role: 'IT Development Intern', org: 'Telecom Egypt (WE), Cairo', when: 'Aug 2022 – Oct 2022', points: ['Assisted senior .NET developers with CRM troubleshooting and application enhancements.'] },
+];
+const projects = [
+  { name: 'Appointment-Management', kind: 'API', stack: ['Node.js', 'Express', 'PostgreSQL', 'JWT', 'Docker'], text: 'REST API for doctors, availability, patient booking and cancellation. Validation, pagination, search, overlap detection, double-booking prevention and concurrency handling.', url: 'https://github.com/Mohamed22Nashaat/Appointment-Management' },
+  { name: 'DeviceManagementSystem', kind: '.NET', stack: ['ASP.NET Core MVC', 'C#', 'EF Core'], text: 'Create, edit and delete devices with categories and custom properties per category. Migrations, data seeder and a service layer behind an interface.', url: 'https://github.com/Mohamed22Nashaat/DeviceManagementSystem' },
+  { name: 'Freshcart', kind: '.NET', stack: ['ASP.NET Core', 'EF Core', 'SQL Server', 'Angular'], text: 'E-commerce platform with REST APIs for authentication, catalog and orders, and a responsive Angular frontend. Lighthouse above 90. Final project of the Route diploma.' },
+  { name: 'Seniors Pal', kind: 'ML', stack: ['Node.js', 'React', 'MongoDB'], text: 'Graduation project: a machine-learning recommendation engine that reported a 35% improvement in decision-making efficiency.' },
+  { name: 'E-Commerce.Web', kind: 'API', stack: ['ASP.NET Core Web API', 'C#'], text: 'Layered e-commerce backend (Domain, Services, Persistence, Presentation, Shared). Early-stage skeleton.', url: 'https://github.com/Mohamed22Nashaat/E-Commerce.Web' },
+  { name: 'Ef-core-1', kind: '.NET', stack: ['EF Core', 'C#'], text: 'Code-first training-center model: students, courses, instructors, departments, topics, with an initial migration.', url: 'https://github.com/Mohamed22Nashaat/Ef-core-1' },
+];
+const skills = [
+  ['Backend', ['C#', 'ASP.NET Core', 'Web Forms', 'EF Core', 'LINQ', 'REST APIs', 'Webhooks']],
+  ['Data', ['SQL Server', 'PostgreSQL', 'Query optimization', 'Database design']],
+  ['Frontend', ['Angular', 'React', 'TypeScript', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind']],
+  ['Tools', ['Git', 'Docker', 'Azure DevOps', 'Postman', 'Swagger', 'Mendix']],
+  ['Practices', ['OOP', 'SOLID', 'MVC', 'Design patterns', 'Agile/Scrum']],
+];
+const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+document.getElementById('exp').innerHTML = experience.map((e) => `<li><div class="pf-when">${esc(e.when)}</div><h3>${esc(e.role)}</h3><div class="pf-org">${esc(e.org)}</div><ul>${e.points.map((p) => `<li>${esc(p)}</li>`).join('')}</ul></li>`).join('');
+document.getElementById('skills').innerHTML = skills.map(([g, items]) => `<div class="pf-skill"><div class="pf-skill-g">${esc(g)}</div><div class="pf-tags">${items.map((s) => `<span>${esc(s)}</span>`).join('')}</div></div>`).join('');
+let current = 'All';
+function render() {
+  const shown = projects.filter((p) => current === 'All' || p.kind === current);
+  document.getElementById('filters').innerHTML = ['All', 'API', '.NET', 'ML'].map((k) => `<button type="button" class="${k === current ? 'is-on' : ''}" aria-pressed="${k === current}" data-k="${esc(k)}">${esc(k)}</button>`).join('');
+  document.getElementById('count').textContent = `${shown.length} of ${projects.length} projects`;
+  document.getElementById('grid').innerHTML = shown.map((p) => `<article class="pf-card"><h3>${esc(p.name)}</h3><p>${esc(p.text)}</p><div class="pf-tags">${p.stack.map((s) => `<span>${esc(s)}</span>`).join('')}</div>${p.url ? `<a href="${esc(p.url)}">View on GitHub →</a>` : ''}</article>`).join('');
+  document.querySelectorAll('#filters button').forEach((b) => b.addEventListener('click', () => { current = b.dataset.k; render(); }));
+}
+render();
+</script></body></html>
